@@ -1,6 +1,7 @@
 ## Diagram
 
-<img src="https://user-images.githubusercontent.com/2349101/158302832-08c4394e-2f80-4255-aa41-bd3a7be15009.png" width="300" height="300">
+<img src="https://user-images.githubusercontent.com/2349101/158400913-e9cd941b-5f5a-426e-89e1-78ee7579ac20.png" width="700" height="600" >
+
 
 ### Users
 | column name    | data type     | details      |
