@@ -23,4 +23,15 @@
 | updatedAt   | datetime    | not null     |
 
 ### Comments
+| column name | data type   | details      |
+|-------------|-------------|--------------|
+| id          | integer     | not null, pk |
+| userId      | int         | not null, fk |
+| postId      | int         | not null     |
+| comment     | string(255) | not null     |
+| createdAt   | datetime    | not null     |
+| updatedAt   | datetime    | not null     |
+
+### Likes
+
 
