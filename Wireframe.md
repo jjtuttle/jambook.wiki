@@ -2,7 +2,7 @@
 <img width="640" alt="jambook-login" src="https://user-images.githubusercontent.com/2349101/158299367-aca0ff40-cf99-47ee-bb45-3bd84790c4f3.png">
 
 ## Sign Up
-<img width="570" alt="signup-modal" src="https://user-images.githubusercontent.com/2349101/158299396-6aac2a9d-f666-4d3a-960e-c2507874e129.png">
+<img width="575" alt="signup-modal" src="https://user-images.githubusercontent.com/2349101/158465524-add160f9-d46d-4725-82f0-fc50db28e6fa.png">
 
 
 ## Main Page
