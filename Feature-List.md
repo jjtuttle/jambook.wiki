@@ -5,6 +5,7 @@
 * Logged in users have access to CRUD features for posts and comments
 
 ## 2. Hosting on Heroku
+* Hosted on Heroku
 
 ## 3. User logged in can create a post up to 255 characters long. 
 * The user that created the post can also delete or edit it
