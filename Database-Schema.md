@@ -2,3 +2,15 @@
 
 <img src="https://user-images.githubusercontent.com/2349101/158302832-08c4394e-2f80-4255-aa41-bd3a7be15009.png" width="300" height="300">
 
+### Users
+| column name    | data type     | details      |
+|----------------|---------------|--------------|
+| id             | integer       | not null, pk |
+| fname          | strig(50)     | not null     |
+| lname          | string(50     | not null     |
+| email          | string(255)   | not null     |
+| hashedPassword | binary string | not null     |
+| createdAt      | datetime      | not null     |
+| updatedAt      | datetime      | not null     |
+
+### Posts
