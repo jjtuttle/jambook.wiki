@@ -6,9 +6,9 @@
 
 
 ## Main Page
-<img width="644" alt="jaambook-sessions" src="https://user-images.githubusercontent.com/2349101/158299451-5cbe2f76-c777-45ee-bfb7-baeadd8f04af.png">
+<img width="649" alt="main-page" src="https://user-images.githubusercontent.com/2349101/158301038-601fb9cd-d204-4b0a-99b8-e16048663448.png">
 
 
 ## Logout
-<img width="262" alt="logout" src="https://user-images.githubusercontent.com/2349101/158299475-c942062c-9d6d-4ea6-b197-d9d50b967cbf.png">
+<img width="262" alt="logout" src="https://user-images.githubusercontent.com/2349101/158301052-96af9840-35d7-48a1-ae80-dc5e5ff38f34.png">
 
