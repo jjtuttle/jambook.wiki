@@ -6,7 +6,8 @@
 
 
 ## Main Page
-<img width="649" alt="main-page" src="https://user-images.githubusercontent.com/2349101/158301038-601fb9cd-d204-4b0a-99b8-e16048663448.png">
+
+<img width="659" alt="main-page" src="https://user-images.githubusercontent.com/2349101/158416120-63789841-b73a-408a-95fd-213a311c6df4.png">
 
 
 ## Logout
