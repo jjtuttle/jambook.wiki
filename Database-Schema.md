@@ -14,3 +14,13 @@
 | updatedAt      | datetime      | not null     |
 
 ### Posts
+| column name | data type   | details      |
+|-------------|-------------|--------------|
+| id          | integer     | not null, pk |
+| userId      | int         | not null, fk |
+| body        | string(255) | not null     |
+| createdAt   | datetime    | not null     |
+| updatedAt   | datetime    | not null     |
+
+### Comments
+
