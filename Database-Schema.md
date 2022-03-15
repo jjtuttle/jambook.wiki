@@ -6,8 +6,9 @@
 | column name    | data type     | details      |
 |----------------|---------------|--------------|
 | id             | integer       | not null, pk |
-| fname          | string(50)     | not null     |
-| lname          | string(50     | not null     |
+| session_token  | string        | not null     |
+| fname          | string(50)    | not null     |
+| lname          | string(50)    | not null     |
 | email          | string(255)   | not null     |
 | hashedPassword | binary string | not null     |
 | createdAt      | datetime      | not null     |
