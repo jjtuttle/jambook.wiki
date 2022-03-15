@@ -1,1 +1,10 @@
-x
+## 1. New account creation, login, log out, and guest/demo login.
+* Users can sign up, log in, and log out.
+* Users can use a demo login to try the site.
+* Users can't use site without logging in.
+* Logged in users have access to CRUD features for posts and comments
+
+## 2. Hosting on Heroku
+
+## 3. User logged in can create a post up to 255 characters long. 
+* The user that created the post can also delete or edit it
