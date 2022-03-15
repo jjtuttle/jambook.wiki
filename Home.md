@@ -3,4 +3,4 @@
 
 <img src="https://raw.githubusercontent.com/wiki/jjtuttle/jambook/images/jambook-login.png" width="300" height="300">
 
-##[Database Shema](./database-schema)
+## [Database Shema](./database-schema)
