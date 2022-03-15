@@ -1,14 +1,12 @@
 ## Diagram
-<img src="https://user-images.githubusercontent.com/2349101/158442305-64b66d62-63a8-4a39-858a-647a274ebf00.png" width="700" height="600">
-
+<img src="https://user-images.githubusercontent.com/2349101/158465703-a5b035fb-a255-445c-8fc0-2f40bb0a7b38.png" width="700" height="600">
 
 
 ### Users
 | column name    | data type     | details      |
 |----------------|---------------|--------------|
 | id             | integer       | not null, pk |
-| fname          | string(50)    | not null     |
-| lname          | string(50)    | not null     |
+| username       | string(40)    | not null     |
 | email          | string(255)   | not null     |
 | hashedPassword | binary string | not null     |
 | createdAt      | datetime      | not null     |
