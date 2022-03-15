@@ -6,7 +6,7 @@
 | column name    | data type     | details      |
 |----------------|---------------|--------------|
 | id             | integer       | not null, pk |
-| fname          | strig(50)     | not null     |
+| fname          | string(50)     | not null     |
 | lname          | string(50     | not null     |
 | email          | string(255)   | not null     |
 | hashedPassword | binary string | not null     |
