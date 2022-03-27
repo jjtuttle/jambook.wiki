@@ -1,5 +1,6 @@
 ## Diagram
-<img src="https://user-images.githubusercontent.com/2349101/158465703-a5b035fb-a255-445c-8fc0-2f40bb0a7b38.png" width="700" height="600">
+
+<img width="802" alt="Screen Shot 2022-03-26 at 7 35 25 PM" src="https://user-images.githubusercontent.com/2349101/160264213-4fdd5c5f-c32e-4550-aec2-0e22f619b519.png" width="700" height="600">
 
 
 ### Users
@@ -8,6 +9,8 @@
 | id             | integer       | not null, pk |
 | username       | string(40)    | not null     |
 | email          | string(255)   | not null     |
+| fName          | string(50)    | not null     |
+| lName          | string(50)    | not null     |
 | hashedPassword | binary string | not null     |
 | createdAt      | datetime      | not null     |
 | updatedAt      | datetime      | not null     |
