@@ -16,7 +16,7 @@ As a current user, logged-in user...
   * U: I want to be able to update a comment should I need to edit.
   * D: I need to be able to delete any comments that are no longer relevant.
 
-# Likes
+# Likes (If time allows 3rd MVP)
 As a current user, logged-in user...
   * C: I'd like to be able to like a post that I think that 'rocks'.
   * R: I want for myself and others to be able to see likes.
